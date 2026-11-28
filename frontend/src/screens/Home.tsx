@@ -208,7 +208,7 @@ export function Home() {
                     <span
                       aria-hidden="true"
                       className={`bars__bar ${h.state === 'open' ? 'bars__bar--open' : h.value === null ? 'bars__bar--none' : ''}`}
-                      style={h.value !== null ? { height: `${Math.round(((h.value - 1) / 2) * 150) + 12}px` } : undefined}
+                      style={h.value !== null ? { height: `calc(var(--history-bar-scale, 150px) * ${(h.value - 1) / 2} + 12px)` } : undefined}
                     />
                     <span className="visually-hidden">{text}</span>
                   </li>
